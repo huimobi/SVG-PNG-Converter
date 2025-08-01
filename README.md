@@ -8,6 +8,10 @@
 - up202306714 Pedro Manuel Pinto Coelho
 - up202309183 Mykyta Melnykovych
 
+## Grade & Retrospective
+**Final Grade:** **19.6/20**
+
+This was my first team-based programming project. Even though it was small project, helped me improve my C++ skills, deepen my understanding of classes and inheritance, and gain experience collaborating in a development team.
 
 ## Accomplished tasks
 
